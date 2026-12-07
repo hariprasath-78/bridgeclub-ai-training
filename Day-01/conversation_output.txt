@@ -1,0 +1,17 @@
+(.venv) PS C:\Users\harii\OneDrive\Documents\bridgeclub-ai-training\Day-01> python conversation.py
+Chat Turn 1:
+Use a `for` loop to visit each element of the list one by one. Inside the loop you can operate on the current item (here we just print it).  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Use an `if` check inside the loop to keep only the elements whose first letter is `'m'`. Then print those matching items.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)

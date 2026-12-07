@@ -1,0 +1,18 @@
+(.venv) PS C:\Users\harii\OneDrive\Documents\bridgeclub-ai-training\Day-01> python seperate_con.py
+Call 1 (list):
+A Python list is an ordered collection of items that can be changed (items can be added, removed, or modified) and is written using square brackets. It can hold values of any type, even mixing them together.  
+
+```python
+fruits = ["apple", "banana", "cherry"]
+print(fruits[1])   # Output: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is a collection of key‑value pairs, where each unique key maps to a value. It lets you look up data quickly by its key instead of by position.  
+
+```python
+# simple dictionary of fruit colors
+fruit_colors = {"apple": "red", "banana": "yellow", "grape": "purple"}
+print(fruit_colors["banana"])   # output: yellow
+```
+-------------------------------------
