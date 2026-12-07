@@ -1,0 +1,36 @@
+# Day 02 – Assignment Report
+
+## 1. Zero-Shot Prompt
+
+Classify the support ticket into exactly one category: Billing, Technical, or Account. Reply with only the category name.
+
+## 2. Few-Shot Prompt
+
+Classify the support ticket into exactly one category: Billing, Technical, or Account. Reply with only the category name.
+
+Examples:
+
+- Ticket: I need a refund for last month. → Billing
+- Ticket: The dashboard won't load on Safari. → Technical
+- Ticket: I forgot my password and need a reset. → Account
+
+## 3. Routing Scores
+
+| Prompting technique | Score |
+|---|---|
+| Zero-Shot | _x__ / 5 |
+| Few-Shot | __x_ / 5 |
+
+## 4. JSON Score
+
+**Valid JSON response:** __x_ / 5
+
+The model was asked to return five tickets in a predefined JSON structure. The response was checked for valid JSON formatting and the correct number of tickets.
+
+## 5. One Limitation
+
+The model may sometimes assign an incorrect category to an ambiguous customer support ticket. Therefore, LLM predictions may require human verification.
+
+## 6. Conclusion
+
+Zero-shot and few-shot prompting were tested using the same five customer support tickets, the same model, and the same generation settings. Their routing scores were compared to understand the effect of providing examples. JSON output was also tested for structured data generation and validation.

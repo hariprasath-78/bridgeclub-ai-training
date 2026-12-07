@@ -1,0 +1,59 @@
+(.venv) PS C:\Users\harii\OneDrive\Documents\bridgeclub-ai-training\Day-02> python json_template.py
+LLM Response:
+{
+    "tickets": [
+        {
+            "id": 1,
+            "text": "I need a refund for my last purchase.",
+            "label": "Billing"
+        },
+        {
+            "id": 2,
+            "text": "My password reset link is not working.",
+            "label": "Account"
+        },
+        {
+            "id": 3,
+            "text": "The app crashes whenever I try to upload a photo.",
+            "label": "Technical"
+        },
+        {
+            "id": 4,
+            "text": "I was double-charged for my subscription this month.",
+            "label": "Billing"
+        },
+        {
+            "id": 5,
+            "text": "How do I change my email address associated with the account?",
+            "label": "Account"
+        }
+    ],
+    "total_count": 5
+}
+
+JSON Validation: SUCCESS
+Total Tickets: 5
+Reported Count: 5
+Ticket Count Validation: PASSED
+
+All Five Tickets:
+
+ID: 1
+Ticket: I need a refund for my last purchase.
+Label: Billing
+
+ID: 2
+Ticket: My password reset link is not working.
+Label: Account
+
+ID: 3
+Ticket: The app crashes whenever I try to upload a photo.
+Label: Technical
+
+ID: 4
+Ticket: I was double-charged for my subscription this month.
+Label: Billing
+
+ID: 5
+Ticket: How do I change my email address associated with the account?
+Label: Account

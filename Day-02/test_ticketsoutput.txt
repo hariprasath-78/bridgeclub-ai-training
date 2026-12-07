@@ -1,0 +1,16 @@
+(.venv) PS C:\Users\harii\OneDrive\Documents\bridgeclub-ai-training\Day-02> python test_tickets.py
+Ticket: My laptop is not turning on even after charging.
+Expected Label: Technical Support
+-------------------------
+Ticket: I forgot my account password. Please help me reset it.
+Expected Label: Account Issue
+-------------------------
+Ticket: I was charged twice for the same purchase.
+Expected Label: Billing Issue
+-------------------------
+Ticket: The application crashes whenever I click the login button.
+Expected Label: Bug Report
+-------------------------
+Ticket: I would like to know how to upgrade my current subscription.
+Expected Label: General Inquiry
+-------------------------

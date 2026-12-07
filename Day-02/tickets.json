@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "text": "I need a refund for my last purchase.",
+        "label": "Billing"
+    },
+    {
+        "id": 2,
+        "text": "My application is not opening.",
+        "label": "Technical"
+    },
+    {
+        "id": 3,
+        "text": "I forgot my account password.",
+        "label": "Account"
+    },
+    {
+        "id": 4,
+        "text": "I was charged twice for the same order.",
+        "label": "Billing"
+    },
+    {
+        "id": 5,
+        "text": "The website keeps showing an error.",
+        "label": "Technical"
+    }
+]

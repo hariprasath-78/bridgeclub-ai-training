@@ -1,0 +1,74 @@
+(.venv) PS C:\Users\harii\OneDrive\Documents\bridgeclub-ai-training\Day-02> python compare_prompts.py
+
+
+========== Zero-Shot ==========
+
+Ticket ID: 1
+Ticket: I need a refund for my last purchase.
+Expected: Billing
+Predicted: Billing
+Correct: True
+
+Ticket ID: 2
+Ticket: My application is not opening.
+Expected: Technical
+Predicted: Technical
+Correct: True
+
+Ticket ID: 3
+Ticket: I forgot my account password.
+Expected: Account
+Predicted: Account
+Correct: True
+
+Ticket ID: 4
+Ticket: I was charged twice for the same order.
+Expected: Billing
+Predicted: Billing
+Correct: True
+
+Ticket ID: 5
+Ticket: The website keeps showing an error.
+Expected: Technical
+Predicted: Technical
+Correct: True
+
+Zero-Shot Score: 5/5
+Zero-Shot Accuracy: 100.00%
+
+========== Few-Shot ==========
+
+Ticket ID: 1
+Ticket: I need a refund for my last purchase.
+Expected: Billing
+Predicted: Billing
+Correct: True
+
+Ticket ID: 2
+Ticket: My application is not opening.
+Expected: Technical
+Predicted: Technical
+Correct: True
+
+Ticket ID: 3
+Ticket: I forgot my account password.
+Expected: Account
+Predicted: Account
+Correct: True
+
+Ticket ID: 4
+Ticket: I was charged twice for the same order.
+Expected: Billing
+Predicted: Billing
+Correct: True
+
+Ticket ID: 5
+Ticket: The website keeps showing an error.
+Expected: Technical
+Predicted: Technical
+Correct: True
+
+Few-Shot Score: 5/5
+Few-Shot Accuracy: 100.00%
+
+========== COMPARISON COMPLETED ==========
